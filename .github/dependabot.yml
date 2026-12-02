@@ -1,0 +1,29 @@
+# Weekly dependency PRs; security fixes are enabled in repository settings.
+version: 2
+updates:
+  - package-ecosystem: pip
+    schedule:
+      interval: weekly
+      day: monday
+      time: 09:00
+      timezone: America/New_York
+    open-pull-requests-limit: 5
+    directory: /
+    groups:
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
+  - package-ecosystem: github-actions
+    schedule:
+      interval: weekly
+      day: monday
+      time: 09:00
+      timezone: America/New_York
+    open-pull-requests-limit: 5
+    directory: /
+    groups:
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch
